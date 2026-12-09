@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <title>DNA 서열을 그리는 방법 | MOON-KEY</title>
+  <meta name="description" content="DNA 염기서열의 드브루인 그래프를 시각화한 박문기의 학부 졸업논문 원고와 인터랙티브 연구 소개." />
+  <link rel="canonical" href="https://moon-key.pages.dev/research/debruijn/" />
+  <meta property="og:title" content="DNA 서열을 그리는 방법 | MOON-KEY" />
+  <meta property="og:description" content="열여섯 개의 서열, 예순네 개의 연결. 관계를 보존하면서 복잡한 그래프를 새롭게 그리는 연구." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://moon-key.pages.dev/research/debruijn/" />
+  <meta property="og:image" content="https://moon-key.pages.dev/og-image.png?v=20261022" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../styles.css?v=20261117-3" />
+  <link rel="stylesheet" href="study.css" />
+  <script src="study.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="../../index.html" aria-label="MOON-KEY 홈">MOON<span class="brand-mark" aria-hidden="true">✳</span>KEY</a>
+    <span class="header-note">RESEARCH / MATHEMATICS</span>
+    <nav aria-label="주 메뉴"><a href="../../index.html#research">연구 목록</a><a href="#paper">논문 원문</a><button class="theme-toggle" type="button" aria-label="어두운 테마로 전환" aria-pressed="false">Dark <span aria-hidden="true">◐</span></button></nav>
+  </header>
+  <main id="main" class="study wrap">
+    <section class="study-hero" aria-labelledby="study-title">
+      <div class="study-intro">
+        <p class="study-kicker">MATHEMATICS · GRAPH DRAWING · 2026</p>
+        <h1 id="study-title">연결을<br /><em>그리는 방법.</em></h1>
+        <p class="study-deck">네 개의 염기, 열여섯 개의 서열, 예순네 개의 연결. 복잡한 관계를 잃지 않고 다른 형태로 보여줄 수 있을까?</p>
+        <p class="study-byline">박문기 · 광운대학교 수학과<br />학부 졸업논문 원고를 바탕으로 한 연구 소개</p>
+        <div class="study-actions"><a class="study-button" href="#explore">그래프 살펴보기</a><a class="study-link" href="park-debruijn-thesis-2026.pdf">논문 PDF 보기 <span class="sr-only">(22쪽)</span></a></div>
+      </div>
+      <figure class="hero-art"><img src="rosette.png" alt="네 개의 공통 염기 연결점과 열여섯 두 글자 정점으로 표현한 장미형 드브루인 그래프" width="1009" height="1009" /><figcaption>논문에 사용된 장미형 배치 · B(4, 2)</figcaption></figure>
+    </section>
+
+    <section class="study-section story-grid" aria-labelledby="question-title">
+      <div><p class="study-kicker">THE QUESTION</p><h2 id="question-title">서열이 이어지는<br /><em>규칙을 보다.</em></h2></div>
+      <div class="story-copy"><p>DNA 염기 A, C, G, T로 만들 수 있는 두 글자 서열은 16개입니다. 한 서열의 마지막 글자와 다음 서열의 첫 글자가 같으면 두 정점을 방향 간선으로 연결합니다.</p><p>예를 들어 <strong>AC → CG</strong>는 가운데 C를 공유합니다. 각 정점에서 네 곳으로 이어지므로 전체 연결은 64개. 이 관계를 하나씩 그리면 구조가 한눈에 들어오기 어렵습니다.</p><p>이 연구는 공통 글자별로 연결을 모아 관계를 보존하고, 그 위에서 반복과 균형, 곡선, 여백을 고려한 배치를 탐구합니다.</p></div>
+    </section>
+
+    <section class="study-section explorer-section" id="explore" aria-labelledby="explore-title">
+      <div class="explorer-heading"><div><p class="study-kicker">INTERACTIVE / B(4, 2)</p><h2 id="explore-title">한 서열에서<br /><em>다음 서열로.</em></h2></div><p>두 글자 서열을 선택하면 마지막 염기를 공유하는 네 개의 다음 서열이 강조됩니다. 아래 그림은 논문의 관계를 이해하기 위한 간략한 도식입니다.</p></div>
+      <div class="explorer-layout">
+        <div class="explorer-visual"><svg id="graph" viewBox="0 0 640 540" role="img" aria-labelledby="graph-title graph-desc"><title id="graph-title">드브루인 그래프 연결 탐색</title><desc id="graph-desc">열여섯 개의 두 글자 정점과 네 개의 공통 염기 연결점을 나타냅니다.</desc></svg><p class="visual-caption">바깥쪽은 두 글자 정점 · 안쪽은 공통 염기 연결점</p></div>
+        <div class="explorer-panel"><p class="panel-label">시작 정점 선택</p><div class="word-grid" id="word-grid" role="group" aria-label="시작 서열 선택"></div><div class="explorer-result" aria-live="polite" aria-atomic="true"><p class="panel-label">선택한 연결</p><p id="path-summary" class="path-summary">AC → C → CA · CC · CG · CT</p><p id="path-explanation">AC의 마지막 글자 C가 다음 서열의 첫 글자가 됩니다.</p></div><noscript><p>인터랙티브 탐색은 JavaScript를 켜면 이용할 수 있습니다. 예를 들어 AC는 CA, CC, CG, CT로 이어집니다.</p></noscript></div>
+      </div>
+    </section>
+
+    <section class="study-section factor-section" aria-labelledby="factor-title">
+      <div><p class="study-kicker">THE IDEA</p><h2 id="factor-title">64개의 연결을<br /><em>32개의 선으로.</em></h2></div>
+      <div class="story-copy"><p>각 서열의 마지막 글자에 해당하는 연결점으로 들어간 뒤, 그 글자로 시작하는 서열로 나갑니다. 예를 들어 <strong>AC → C → CG</strong>는 원래의 간선 <strong>AC → CG</strong>에 대응합니다.</p><p>이처럼 네 개의 연결점과 32개의 방향 연결선은 64개의 원래 관계를 각각 고유한 두 단계 경로로 표현합니다. 자기 자신으로 돌아오는 관계도 포함됩니다.</p><p class="method-note">이는 원래 간선의 개수가 32개가 되었다는 뜻이 아닙니다. 같은 인접 관계를 중간 연결점을 통해 표현하는 방식입니다.</p></div>
+    </section>
+
+    <section class="study-section direct-section" aria-labelledby="direct-title">
+      <div class="direct-heading"><div><p class="study-kicker">TWO WAYS TO DRAW</p><h2 id="direct-title">관계는 같고,<br /><em>표현은 다르게.</em></h2></div><p>왼쪽은 원래의 간선을 직접 그린 원형 배치, 오른쪽은 공통 염기 연결점을 이용한 장미형 배치입니다. 두 도판 모두 논문에서 사용했습니다.</p></div>
+      <div class="direct-comparison"><figure><img src="direct.png" alt="두 글자 서열 16개의 관계를 64개 방향 간선으로 직접 그린 원형 도판" loading="lazy" /><figcaption>직접 표현 · 정점 16개, 간선 64개</figcaption></figure><figure><img src="rosette.png" alt="공통 염기 네 개를 연결점으로 이용해 같은 관계를 두 단계 경로로 표현한 장미형 도판" loading="lazy" /><figcaption>연결점 표현 · 정점 16개, 연결점 4개, 연결선 32개</figcaption></figure></div>
+    </section>
+
+    <section class="study-section composition-section" aria-labelledby="composition-title">
+      <div class="composition-copy"><p class="study-kicker">FORM &amp; TRADEOFF</p><h2 id="composition-title">비워낸 중심,<br /><em>새로운 균형.</em></h2><p>같은 관계를 유지해도 곡선을 어떻게 배치하느냐에 따라 중심의 여백과 선의 교차가 달라집니다. 논문은 장미형 배치와 균일한 곡선 배치를 비교합니다.</p><p>선택한 장미형의 중심선 기준 여백은 비교한 균일 곡선보다 73.7% 컸지만, 교차는 더 많았습니다. 여백을 넓히는 선택에 따르는 교차 비용을 함께 기록한 것입니다.</p><p class="method-note">이 수치는 논문에서 비교한 특정 배치에 대한 결과입니다. 전체 배치 중 최적이거나 실제 읽기 쉽다는 뜻은 아닙니다.</p></div>
+      <figure class="comparison-art"><img src="comparison.png" width="1133" height="1523" alt="위는 선택한 장미형 배치, 아래는 같은 연결을 나타내는 균일 곡선 배치" loading="lazy" /><figcaption>논문 비교 도판 · 위: 선택한 장미형 / 아래: 균일 곡선</figcaption></figure>
+    </section>
+
+    <section class="paper-section" id="paper" aria-labelledby="paper-title"><p class="study-kicker">THE MANUSCRIPT</p><div class="paper-layout"><div><h2 id="paper-title">연구의 전체 기록.</h2><p class="paper-title" lang="en">Aesthetic Representation of De Bruijn Graphs Based on DNA Base Sequences</p><p>Moon-ki Park · Kwangwoon University, Department of Mathematics · 2026</p><p class="method-note">학부 졸업논문 원고 · 영문 · 22쪽. 공개본은 원고 본문이며 앞의 미서명 승인서 양식은 제외했습니다.</p></div><a class="paper-download" href="park-debruijn-thesis-2026.pdf">PDF 원문 보기 <span>22 PAGES · PDF</span></a></div></section>
+  </main>
+  <footer class="study-footer wrap"><a class="wordmark" href="../../index.html">MOON<span class="brand-mark" aria-hidden="true">✳</span>KEY</a><a href="../../index.html#research">연구 목록으로 돌아가기</a><span>© 2026 MOON-KEY</span></footer>
+</body>
+</html>

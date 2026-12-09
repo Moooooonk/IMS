@@ -9,7 +9,7 @@ const projects = JSON.parse(
 );
 const archive = readFileSync(resolve(root, "projects.html"), "utf8");
 const errors = [];
-for (const page of ["index.html", "projects.html"]) {
+for (const page of ["index.html", "projects.html", "research/debruijn/index.html"]) {
   const source = readFileSync(resolve(root, page), "utf8");
   if (!source.includes("script-src 'self'"))
     errors.push(`${page}: missing strict script policy`);
@@ -25,7 +25,7 @@ for (const page of ["index.html", "projects.html"]) {
       errors.push(`${page}: unsafe ${attribute} protocol`);
       continue;
     }
-    const file = resolve(root, value.split("#")[0].split("?")[0]);
+    const file = resolve(dirname(resolve(root, page)), value.split("#")[0].split("?")[0]);
     if (!existsSync(file)) errors.push(`${page}: missing ${value}`);
   }
 }
@@ -52,5 +52,5 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(
-  `PASS: 2 pages, ${projects.length} project links, strict CSP, local assets, manifest and JS syntax.`,
+  `PASS: 3 pages, ${projects.length} project links, strict CSP, local assets, manifest and JS syntax.`,
 );
