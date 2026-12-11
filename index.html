@@ -31,7 +31,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="manifest" href="manifest.json" />
-    <link rel="stylesheet" href="styles.css?v=20261117-3" />
+    <link rel="stylesheet" href="styles.css?v=20261211-research" />
     <script src="main.js?v=20261022" defer></script>
   </head>
   <body>
@@ -273,194 +273,210 @@
         <section class="research-section" id="research" aria-labelledby="research-title">
           <header class="research-heading">
             <div>
-              <span class="eyebrow">SELECTED RESEARCH</span>
-              <h3 id="research-title">Geometry &amp; <em>generation.</em></h3>
-              <p class="research-summary">불완전한 관측에서 3D 구조를 복원하고, 생성 모델의 공간 제어와 그래프의 시각적 구조를 탐구합니다.</p>
+              <h3 id="research-title">Research &amp; <em>publications.</em></h3>
+              <p class="research-summary">3D 복원, 생성 모델의 공간 제어, 그래프 시각화를 연구합니다.</p>
             </div>
             <a class="publication-link" href="#patents">발명과 개발</a>
           </header>
-          <ol class="publication-list">
+          <ul class="publication-list" role="list">
             <li>
               <article class="publication" aria-labelledby="research-face-title">
                 <div class="publication-meta">
-                  <span class="publication-index">01 / 3D VISION</span>
-                  <span class="research-topic">얼굴 복원과 정합</span>
+                  <span class="publication-source">CMES</span>
+                  <span class="publication-kind">2026 · 학술지</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="research-face-title">사진에서 복원한 얼굴을 실제 스캔에 맞추는 방법.</h4>
-                  <p class="research-question">두 얼굴의 표면을 맞추면서, 눈 주변의 구조도 보존할 수 있을까?</p>
-                  <p class="publication-description">단일 이미지로 복원한 얼굴 메쉬와 3D 스캔 사이의 정합을 연구했습니다. 눈 영역의 형상을 보존하는 보정, 실패 유형에 따른 복구, 정합 결과의 품질 검증을 함께 다뤘습니다.</p>
-                  <p class="publication-description">이 연구와 관련해 눈 영역 보존형 다단계 3D 얼굴 정합 소프트웨어의 작성에도 참여했습니다. 해당 소프트웨어는 2026년 국가연구개발 성과물로 등록되었습니다.</p>
-                  <details class="research-reference">
-                    <summary>관련 논문</summary>
-                    <div class="reference-body">
-                      <h5 id="paper-eye-title" lang="en">Eye-Preserving 3D Face Registration Using Single-Image Reconstruction and Failure-Type Stratification</h5>
-                      <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, Doheyon Park, Gunwoo Kim, Soonchul Kwon, Mujung Kim, Bongsaeng Kim, Eungi Hong, Eunhyun Bae, Seowon Yang, Jisang Yoo</p>
-                      <p class="publication-venue"><span lang="en">Computer Modeling in Engineering &amp; Sciences (CMES)</span> · 2026</p>
-                      <a class="publication-link" href="https://doi.org/10.32604/cmes.2026.089502" target="_blank" rel="noopener noreferrer" aria-label="Eye-Preserving 3D Face Registration 논문 읽기, DOI">논문 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> 새 탭</span></a>
-                    </div>
-                  </details>
+                  <h4 id="research-face-title">눈의 형상을 보존하는 3D 얼굴 정합</h4>
+                  <p class="publication-description">사진 한 장으로 복원한 얼굴 메쉬를 3D 스캔에 맞췄습니다. 눈 주변의 형태를 유지하면서 정합 실패를 유형별로 복구하고 결과를 검증했습니다.</p>
+                  <div class="publication-actions">
+                    <details class="research-reference">
+                      <summary>논문 정보</summary>
+                      <div class="reference-body">
+                        <h5 id="paper-eye-title" lang="en">Eye-Preserving 3D Face Registration Using Single-Image Reconstruction and Failure-Type Stratification</h5>
+                        <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, Doheyon Park, Gunwoo Kim, Soonchul Kwon, Mujung Kim, Bongsaeng Kim, Eungi Hong, Eunhyun Bae, Seowon Yang, Jisang Yoo</p>
+                        <p class="publication-venue"><span lang="en">Computer Modeling in Engineering &amp; Sciences</span> · 149(2), 논문 52 · 2026</p>
+                        <p class="publication-venue">DOI 10.32604/cmes.2026.089502</p>
+                        <p class="publication-venue">관련 소프트웨어 작성 참여 · 2026년 국가연구개발 성과물 등록</p>
+                      </div>
+                    </details>
+                    <a class="publication-link" href="https://www.techscience.com/CMES/v149n2/69822" target="_blank" rel="noopener noreferrer">논문 읽기<span class="sr-only"> (CMES, 새 탭)</span></a>
+                  </div>
                 </div>
               </article>
             </li>
             <li>
               <article class="publication" aria-labelledby="research-prompt-title">
                 <div class="publication-meta">
-                  <span class="publication-index">02 / GENERATION</span>
-                  <span class="research-topic">프롬프트의 일관성</span>
+                  <span class="publication-source">IICCC</span>
+                  <span class="publication-kind">2026 · 학회</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="research-prompt-title">프롬프트를 객체·속성·공간 관계로 구조화하기.</h4>
-                  <p class="research-question">단어의 순서와 부가 문구가 바뀌면 생성 결과는 얼마나 달라질까?</p>
-                  <p class="publication-description">프롬프트의 의도를 객체·속성·공간 관계로 정리하는 SPARC를 연구했습니다. 같은 뜻을 다른 표현으로 전달했을 때, 공통된 시각 명세가 생성 결과의 일관성에 미치는 영향을 평가했습니다.</p>
-                  <details class="research-reference">
-                    <summary>관련 논문</summary>
-                    <div class="reference-body">
-                      <h5 id="paper-sparc-title" lang="en">SPARC: Visual Contract Normalization Robust to Surface-Form Prompt Perturbations</h5>
-                      <p class="publication-authors" lang="en"><strong>MoonKi Park</strong>, HyunJun Park, Mujung Kim, Jisang Yoo, Soonchul Kwon</p>
-                      <p class="publication-venue"><span lang="en">IICCC 2026 · Smart Convergence of Culture Technology Letters (SCCTL), Vol. 12, pp. 63–70</span></p>
-                      <a class="publication-link" href="https://www.ipact.kr/support/conference_view.php?bbs_code=conference&amp;idx=505&amp;page=1&amp;sch_open=Y" target="_blank" rel="noopener noreferrer" aria-label="SPARC가 수록된 IICCC 2026 공식 논문집 안내">학회 논문집 <span aria-hidden="true">↗</span><span class="sr-only"> 새 탭</span></a>
-                    </div>
-                  </details>
+                  <h4 id="research-prompt-title">프롬프트 표현과 생성 결과의 일관성</h4>
+                  <p class="publication-description">SPARC는 프롬프트를 객체, 속성, 공간 관계로 정리합니다. 같은 의도를 다르게 표현했을 때 생성 결과의 일관성이 어떻게 달라지는지 비교했습니다.</p>
+                  <div class="publication-actions">
+                    <details class="research-reference">
+                      <summary>논문 정보</summary>
+                      <div class="reference-body">
+                        <h5 id="paper-sparc-title" lang="en">SPARC: Visual Contract Normalization Robust to Surface-Form Prompt Perturbations</h5>
+                        <p class="publication-authors" lang="en"><strong>MoonKi Park</strong>, HyunJun Park, Mujung Kim, Jisang Yoo, Soonchul Kwon</p>
+                        <p class="publication-venue"><span lang="en">IICCC 2026 · Smart Convergence of Culture Technology Letters</span> · 12, 63–70</p>
+                      </div>
+                    </details>
+                    <a class="publication-link" href="https://www.ipact.kr/support/conference_view.php?bbs_code=conference&amp;idx=505&amp;page=1&amp;sch_open=Y" target="_blank" rel="noopener noreferrer">논문집 보기<span class="sr-only"> (IICCC, 새 탭)</span></a>
+                  </div>
                 </div>
               </article>
             </li>
             <li>
               <article class="publication" aria-labelledby="research-spatial-title">
                 <div class="publication-meta">
-                  <span class="publication-index">03 / SPATIAL CONTROL</span>
-                  <span class="research-topic">3D 공간 참조</span>
+                  <span class="publication-source">KJAI</span>
+                  <span class="publication-kind">2026 · 학술지</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="research-spatial-title">3D 장면을 생성 모델이 읽을 수 있는 참조로.</h4>
-                  <p class="research-question">객체와 카메라의 배치를 어떤 형태로 보여줘야 의도가 전달될까?</p>
-                  <p class="publication-description">객체와 카메라의 3D 배치를 이미지 생성 모델이 읽을 수 있는 참조로 바꾸는 EMC(Executable Motion Contract)를 연구했습니다. 네 가지 참조 표현과 두 가지 입력 구성을 비교해, 생성 이미지가 계획한 객체 위치와 크기를 얼마나 따르는지 평가했습니다.</p>
-                  <a class="publication-link" href="https://www.accesson.kr/kjai/v.14/4/23/60626" target="_blank" rel="noopener noreferrer">KJAI 논문 읽기<span class="sr-only"> 새 탭</span></a>
-                  <details class="research-reference">
-                    <summary>관련 논문</summary>
-                    <div class="reference-body">
-                      <h5 id="paper-emc-title" lang="en">Evaluating 3D Spatial References in Executable Motion Contracts</h5>
-                      <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, HyeonJun Park, Soonchul Kwon, Jisang Yoo</p>
-                      <p class="publication-venue"><span lang="en">Korean Journal of Artificial Intelligence (KJAI)</span> · 2026 · 14(4), 23–35 · 온라인 선공개</p>
-                      <p class="publication-venue">DOI 10.24225/kjai.2026.14.4.23</p>
-                    </div>
-                  </details>
+                  <h4 id="research-spatial-title">3D 공간 참조를 이용한 이미지 생성</h4>
+                  <p class="publication-description">EMC에서 객체와 카메라의 3D 배치를 이미지 참조로 변환했습니다. 참조 표현과 입력 구성을 바꾸며, 생성된 이미지가 계획된 객체의 위치와 크기를 얼마나 따르는지 평가했습니다.</p>
+                  <div class="publication-actions">
+                    <details class="research-reference">
+                      <summary>논문 정보</summary>
+                      <div class="reference-body">
+                        <h5 id="paper-emc-title" lang="en">Evaluating 3D Spatial References in Executable Motion Contracts</h5>
+                        <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, HyeonJun Park, Soonchul Kwon, Jisang Yoo</p>
+                        <p class="publication-venue"><span lang="en">Korean Journal of Artificial Intelligence</span> · 14(4), 23–35 · 2026 · 온라인 선공개</p>
+                        <p class="publication-venue">DOI 10.24225/kjai.2026.14.4.23</p>
+                      </div>
+                    </details>
+                    <a class="publication-link" href="https://www.accesson.kr/kjai/v.14/4/23/60626" target="_blank" rel="noopener noreferrer">논문 읽기<span class="sr-only"> (KJAI, 새 탭)</span></a>
+                  </div>
                 </div>
               </article>
             </li>
             <li>
               <article class="publication" aria-labelledby="research-video-title">
                 <div class="publication-meta">
-                  <span class="publication-index">04 / VIDEO GENERATION</span>
-                  <span class="research-topic">외형과 배치의 관계</span>
+                  <span class="publication-source">DigiCon</span>
+                  <span class="publication-kind">2026 · 학회</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="research-video-title">더 사실적인 영상은 공간 배치도 더 정확할까?</h4>
-                  <p class="publication-description">3D 참조 이미지의 외형을 개선했을 때 생성 영상에 나타나는 변화를 살펴봤습니다. 사실감과 공간 배치 정확도를 함께 비교하며, 두 목표 사이의 상충 관계를 연구했습니다.</p>
-                  <details class="research-reference">
-                    <summary>연구 원고</summary>
-                    <div class="reference-body">
-                      <h5 id="paper-digicon-title" lang="en">Appearance and Layout Tradeoffs in 3D Guided Video Generation</h5>
-                      <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, HyeonJun Park, Soonchul Kwon, Jisang Yoo</p>
-                      <p class="publication-venue"><span lang="en">DigiCon 2026</span></p>
-                    </div>
-                  </details>
+                  <h4 id="research-video-title">생성 영상의 사실감과 공간 배치</h4>
+                  <p class="publication-description">3D 참조 이미지의 외형을 보정한 뒤 생성 영상의 사실감과 객체 배치 정확도가 어떻게 달라지는지 비교했습니다.</p>
+                  <div class="publication-actions">
+                    <details class="research-reference">
+                      <summary>논문 정보</summary>
+                      <div class="reference-body">
+                        <h5 id="paper-digicon-title" lang="en">Appearance and Layout Tradeoffs in 3D Guided Video Generation</h5>
+                        <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, HyeonJun Park, Soonchul Kwon, Jisang Yoo</p>
+                        <p class="publication-venue"><span lang="en">DigiCon 2026</span></p>
+                      </div>
+                    </details>
+                    <a class="publication-link" href="https://edas.info/p35692#S1571065955" target="_blank" rel="noopener noreferrer">발표 프로그램<span class="sr-only"> (DigiCon, 새 탭)</span></a>
+                  </div>
                 </div>
               </article>
             </li>
             <li>
               <article class="publication" aria-labelledby="research-motion-title">
                 <div class="publication-meta">
-                  <span class="publication-index">05 / CAMERA MOTION</span>
-                  <span class="research-topic">키프레임 사이의 구도</span>
+                  <span class="publication-source">EEECS</span>
+                  <span class="publication-kind">2026 · 학회 원고</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="research-motion-title">장면의 시작과 끝 사이도 계획대로 움직였을까?</h4>
-                  <p class="research-question">카메라 이동의 중간 구도를 어떻게 확인할 수 있을까?</p>
-                  <p class="publication-description">생성 영상의 양끝 키프레임뿐 아니라 그 사이의 구도를 살펴보는 방법을 연구했습니다. 중간 시점의 참조와 윤곽을 비교해, 시작과 끝 장면의 단순 복사로 설명되지 않는 변화를 확인합니다.</p>
-                  <details class="research-reference">
-                    <summary>연구 원고</summary>
-                    <div class="reference-body">
-                      <h5 id="paper-eeecs-title" lang="en">Measuring Composition Between Keyframes in Generated Camera Moves</h5>
-                      <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, Soonchul Kwon</p>
-                      <p class="publication-venue"><span lang="en">EEECS 2026</span> 제출 원고</p>
-                    </div>
-                  </details>
+                  <h4 id="research-motion-title">카메라 이동에서 키프레임 사이의 구도</h4>
+                  <p class="publication-description">생성 영상의 중간 프레임 윤곽을 3D 참조와 비교해, 시작과 끝을 맞추는 것만으로는 설명할 수 없는 구도 변화를 측정했습니다.</p>
+                  <div class="publication-actions">
+                    <details class="research-reference">
+                      <summary>논문 정보</summary>
+                      <div class="reference-body">
+                        <h5 id="paper-eeecs-title" lang="en">Measuring Composition Between Keyframes in Generated Camera Moves</h5>
+                        <p class="publication-authors" lang="en"><strong>Moonki Park</strong>, Soonchul Kwon</p>
+                        <p class="publication-venue"><span lang="en">EEECS 2026</span> 제출 원고</p>
+                      </div>
+                    </details>
+                  </div>
                 </div>
               </article>
             </li>
             <li>
               <article class="publication" aria-labelledby="research-graph-title">
                 <div class="publication-meta">
-                  <span class="publication-index">06 / GRAPH GEOMETRY</span>
-                  <span class="research-topic">DNA 서열과 그래프</span>
+                  <span class="publication-source">광운대학교 수학과</span>
+                  <span class="publication-kind">2026 · 학부 졸업논문</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="research-graph-title">복잡한 연결을 더 명료한 형태로 그리기.</h4>
-                  <p class="research-question">DNA 염기서열의 관계를 유지하면서 그래프의 구조를 어떻게 드러낼까?</p>
-                  <p class="publication-description">수학과 학부 졸업논문에서 DNA 염기서열로 만든 드브루인 그래프를 시각화했습니다. 공통 염기를 나타내는 연결점을 통해 원래의 인접 관계를 보존하고, 여러 배치에서 선의 교차와 중앙 여백을 비교했습니다.</p>
-                  <a class="publication-link" href="research/debruijn/">연구 살펴보기</a>
-                  <details class="research-reference">
-                    <summary>학부 졸업논문 원고</summary>
-                    <div class="reference-body">
-                      <h5 id="paper-graph-title" lang="en">Aesthetic Representation of De Bruijn Graphs Based on DNA Base Sequences</h5>
-                      <p class="publication-authors" lang="en"><strong>Moon-ki Park</strong></p>
-                      <p class="publication-venue">광운대학교 수학과 · 2026</p>
-                    </div>
-                  </details>
+                  <h4 id="research-graph-title">DNA 서열의 드브루인 그래프 시각화</h4>
+                  <p class="publication-description">공통 염기를 연결점으로 삼아 서열의 인접 관계를 보존했습니다. 여러 배치를 그려 선의 교차와 중앙 여백이 어떻게 달라지는지 비교했습니다.</p>
+                  <div class="publication-actions">
+                    <details class="research-reference">
+                      <summary>논문 정보</summary>
+                      <div class="reference-body">
+                        <h5 id="paper-graph-title" lang="en">Aesthetic Representation of De Bruijn Graphs Based on DNA Base Sequences</h5>
+                        <p class="publication-authors" lang="en"><strong>Moon-ki Park</strong></p>
+                        <p class="publication-venue">광운대학교 수학과 · 2026 · 학부 졸업논문 원고</p>
+                        <a class="publication-link" href="research/debruijn/park-debruijn-thesis-2026.pdf">논문 PDF 보기</a>
+                      </div>
+                    </details>
+                    <a class="publication-link" href="research/debruijn/">연구 페이지</a>
+                  </div>
                 </div>
               </article>
             </li>
-          </ol>
+          </ul>
         </section>
         <section class="research-section" id="patents" aria-labelledby="patents-title">
           <header class="research-heading">
             <div>
-              <span class="eyebrow">INVENTIONS</span>
-              <h3 id="patents-title">Invention &amp; <em>implementation.</em></h3>
-              <p class="research-summary">3D 형상을 복원·정합하고 생성 참조를 개선하기 위해 직접 설계하고 구현한 기술을 소개합니다.</p>
+              <h3 id="patents-title">Inventions &amp; <em>development.</em></h3>
+              <p class="research-summary">3D 형상과 생성 참조를 다루며 직접 설계하고 구현한 기술입니다.</p>
             </div>
           </header>
-          <ol class="publication-list">
+          <ul class="publication-list" role="list">
             <li>
               <article class="publication" aria-labelledby="patent-face-title">
                 <div class="publication-meta">
-                  <span class="publication-index">01 / FACE GEOMETRY</span>
-                  <span class="research-topic">얼굴 복원과 정합</span>
+                  <span class="publication-source">특허 출원</span>
+                  <span class="publication-kind">2026</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="patent-face-title">얼굴 메쉬와 3D 스캔의 정합.</h4>
-                  <p class="publication-description">서로 다른 방식으로 얻은 얼굴 형상을 정합하고, 복원 결과의 신뢰성을 높이는 연구.</p>
-                  <p class="publication-venue">국내 특허 출원 완료<br />출원서 기재 발명자 · 박문기 외 3인<br />출원인 · 광운대학교 산학협력단</p>
-                </div>
-              </article>
-            </li>
-            <li>
-              <article class="publication" aria-labelledby="patent-volume-title">
-                <div class="publication-meta">
-                  <span class="publication-index">02 / 3D MEASUREMENT</span>
-                  <span class="research-topic">형상 복원과 체적</span>
-                </div>
-                <div class="publication-body">
-                  <h4 id="patent-volume-title">신체 구간의 3D 복원과 체적 측정.</h4>
-                  <p class="publication-description">신체 구간을 3D 형상으로 복원하고, 체적을 추정하는 연구.</p>
+                  <h4 id="patent-face-title">얼굴 메쉬와 3D 스캔의 정합</h4>
+                  <p class="publication-description">서로 다른 방식으로 얻은 얼굴 형상을 맞추면서 눈 부위의 형태를 보존하는 기술입니다.</p>
+                  <div class="publication-actions">
+                    <details class="research-reference">
+                      <summary>출원 정보</summary>
+                      <div class="reference-body">
+                        <p class="publication-venue">국내 출원 · 2026년 8월 26일</p>
+                        <p class="publication-venue">출원서 기재 발명자 · 박문기 외 3인</p>
+                        <p class="publication-venue">출원인 · 광운대학교 산학협력단</p>
+                      </div>
+                    </details>
+                  </div>
                 </div>
               </article>
             </li>
             <li>
               <article class="publication" aria-labelledby="patent-reference-title">
                 <div class="publication-meta">
-                  <span class="publication-index">03 / VISUAL REFERENCE</span>
-                  <span class="research-topic">생성 참조의 외형</span>
+                  <span class="publication-source">특허 출원</span>
+                  <span class="publication-kind">2026</span>
                 </div>
                 <div class="publication-body">
-                  <h4 id="patent-reference-title">생성 참조 이미지의 표면 보정.</h4>
-                  <p class="publication-description">3D 장면을 바탕으로 만든 참조 이미지의 외형을 다듬고, 생성 모델에 전달하는 연구.</p>
-                  <p class="publication-venue">특허 출원 완료</p>
+                  <h4 id="patent-reference-title">생성 참조 이미지의 표면 보정</h4>
+                  <p class="publication-description">3D 장면에서 만든 참조 이미지의 표면 표현을 다듬어 생성 모델에 전달하는 기술입니다.</p>
                 </div>
               </article>
             </li>
-          </ol>
+            <li>
+              <article class="publication" aria-labelledby="patent-volume-title">
+                <div class="publication-meta">
+                  <span class="publication-source">기술 연구</span>
+                  <span class="publication-kind">2026</span>
+                </div>
+                <div class="publication-body">
+                  <h4 id="patent-volume-title">신체 구간의 3D 복원과 체적 추정</h4>
+                  <p class="publication-description">부분적으로 관측한 신체 구간을 닫힌 3D 형상으로 복원해 체적을 추정하는 연구입니다.</p>
+                </div>
+              </article>
+            </li>
+          </ul>
         </section>
       </section>
       <section class="notes-section wrap" aria-labelledby="notes-title">

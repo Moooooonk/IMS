@@ -656,9 +656,10 @@ h2 {
   font-weight: 400;
 }
 .research-summary {
-  max-width: 350px;
+  margin-top: 10px;
+  max-width: 43rem;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 1rem;
   line-height: 1.8;
   word-break: keep-all;
 }
@@ -670,57 +671,63 @@ h2 {
 }
 .publication {
   display: grid;
-  grid-template-columns: 170px minmax(0, 1fr);
-  gap: 32px;
-  padding-block: 30px 32px;
+  grid-template-columns: minmax(10rem, 16%) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 64px);
+  padding-block: 26px 28px;
   border-top: 1px solid var(--line);
 }
 .publication-meta {
   display: flex;
   align-items: flex-start;
   flex-direction: column;
-  gap: 14px;
+  gap: 5px;
   padding-top: 4px;
 }
-.publication-index {
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 10px;
-  line-height: 1.6;
-  letter-spacing: 0.7px;
-}
-.research-topic {
+.publication-source {
   color: var(--ink);
-  font-size: 12px;
-  line-height: 1.8;
-}
-.research-question {
-  margin-top: 12px;
-  color: var(--ink);
-  font-size: 15px;
-  line-height: 1.8;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
   word-break: keep-all;
 }
+.publication-kind {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.publication-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 16px;
+  max-width: 49.375rem;
+  margin-top: 10px;
+}
 .research-reference {
-  margin-top: 20px;
+  min-width: 0;
 }
 .research-reference summary {
   width: fit-content;
-  padding: 7px 4px 7px 0;
-  font-size: 12px;
+  padding: 8px 4px 8px 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
   cursor: pointer;
+}
+.research-reference summary:hover {
+  color: var(--ink);
 }
 .research-reference summary:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 5px;
 }
 .reference-body {
-  margin-top: 12px;
-  padding: 4px 0 4px 20px;
+  margin-top: 8px;
+  padding: 2px 0 2px 16px;
   border-left: 1px solid var(--line);
 }
 .reference-body h5 {
-  margin: 0 0 12px;
+  margin: 0 0 8px;
   font-family: var(--serif);
   font-size: 20px;
   font-weight: 400;
@@ -731,21 +738,20 @@ h2 {
   min-width: 0;
 }
 .publication-body h4 {
-  max-width: 900px;
-  margin: 0 0 13px;
-  font-family: var(--serif);
-  font-size: clamp(23px, 2.2vw, 28px);
-  font-weight: 400;
-  line-height: 1.32;
-  letter-spacing: -0.35px;
+  margin: 0;
+  font-family: var(--sans);
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 .publication-authors,
 .publication-venue {
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.8;
+  font-size: 0.875rem;
+  line-height: 1.65;
   overflow-wrap: anywhere;
 }
 .publication-authors strong {
@@ -756,27 +762,28 @@ h2 {
   margin-top: 3px;
 }
 .publication-description {
-  max-width: 790px;
-  margin-top: 14px;
+  max-width: 49.375rem;
+  margin-top: 7px;
   color: var(--muted);
-  font-size: 14px;
-  line-height: 1.9;
+  font-size: 1rem;
+  line-height: 1.7;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 .publication-link {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
-  margin-top: 15px;
-  padding-block: 5px;
-  border-bottom: 1px solid var(--line);
-  font-size: 11px;
+  width: fit-content;
+  padding-block: 8px;
+  font-size: 0.875rem;
   line-height: 1.6;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.28em;
 }
 .publication-link:hover {
   color: var(--accent);
-  border-color: var(--accent);
+  text-decoration-color: var(--accent);
 }
 .notes-section {
   padding-block: 18px 76px;
@@ -1278,7 +1285,9 @@ h2 {
     margin-top: 44px;
   }
   .research-heading {
-    display: block;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
     padding-block: 26px;
   }
   .research-heading h3 {
@@ -1286,29 +1295,23 @@ h2 {
     letter-spacing: -1px;
   }
   .research-summary {
-    margin-top: 16px;
     max-width: 100%;
   }
   .publication {
     grid-template-columns: minmax(0, 1fr);
-    gap: 17px;
-    padding-block: 24px 28px;
+    gap: 8px;
+    padding-block: 20px 22px;
   }
   .publication-meta {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 10px 20px;
+    gap: 4px 12px;
     padding-top: 0;
   }
-  .publication-body h4 {
-    font-size: 23px;
-    line-height: 1.35;
-    letter-spacing: -0.2px;
-  }
-  .publication-description {
-    font-size: 12px;
+  .reference-body h5 {
+    font-size: 1rem;
   }
   .notes-section {
     padding-block: 0 42px;
